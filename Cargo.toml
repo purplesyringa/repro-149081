@@ -1,0 +1,10 @@
+[package]
+name = "repro-149081"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dependency = "0.1.0"
+
+[profile.dev.package."*"]
+opt-level = 3
