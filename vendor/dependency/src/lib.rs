@@ -1,4 +1,5 @@
-fn f<T: WithAssoc<Assoc = U>, U>(ptr: *const Wrapper<T>) {
+fn f<T: WithAssoc<Assoc = U>, U>(value: T) {
+    let ptr: *const Wrapper<T> = (&raw const value).cast();
     unsafe { &*ptr };
 }
 
